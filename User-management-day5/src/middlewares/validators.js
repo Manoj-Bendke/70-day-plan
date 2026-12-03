@@ -23,7 +23,7 @@ async function loginValidation(req, res, next) {
   try {
     const result = await loginValidationSchema.safeParse(req.body);
     if (!result.success) {
-      return res.json({
+      return res.status(400).json({
         success: false,
         errors: result.error.flatten().fieldErrors,
       });
