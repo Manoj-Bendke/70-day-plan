@@ -1,0 +1,5 @@
+{
+  "pass_mark": 50,
+  "grade_boundaries": {"A": 90, "B": 75, "C": 50},
+  "output_file": "report.json"
+}
